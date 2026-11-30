@@ -1,0 +1,69 @@
+{
+  "release_id": "topic001-phase-a-v1.1",
+  "private_freeze": {
+    "commit": "3a28aa3ac0055adbdbfc8848be82a57fca86dccf",
+    "tag": "phase-a-v1.1-freeze",
+    "tag_object": "a96e762d15249d4b11d273e184bb0d47ad859976",
+    "approval_specification_sha256": "ab6ac768c09e6ca95c80b38125a188f063052dbaeb1db22d81ad4c8e07479afb",
+    "freeze_specification_sha256": "96c048597cb04fe26e22cae1cfca31599ec3e91d1b97c6fed72e4dd78df06032",
+    "freeze_manifest_sha256": "24a66bb98e498f55a975d11d8e65484f9ae0901ecf194cf9b942b06c85ee9a80"
+  },
+  "scope": "All payload files except this manifest. Paths are rooted at the release ZIP root.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 46,
+      "sha256": "ece797f716e9be49128549fe7e26f19cb04bd65dd20bcb3ae3b07910c38542c4"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 627,
+      "sha256": "39fefaa35c1c4aeb366d4b319d3aecc25a6b794cf3053cedaa2b1a293403a1e6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 552,
+      "sha256": "31a8e5a5dd461fa2d3ec77e405a1fd638e2fda44947859859bf460ad58c7607d"
+    },
+    {
+      "path": "topic001/phase-a/v1.1/CHARTER.md",
+      "bytes": 10424,
+      "sha256": "d10ff43e798c5cefe30517b64a0f61c32b17f4bcb05c8501265f8724a2ce395b"
+    },
+    {
+      "path": "topic001/phase-a/v1.1/D42_SOURCE_PRESERVATION_AND_HASH_POLICY.md",
+      "bytes": 2555,
+      "sha256": "71f0c997015d4350d9f91b6ea786ef34bfd6fd62e0120e77bd7b5832ffc944d9"
+    },
+    {
+      "path": "topic001/phase-a/v1.1/DECISION_REGISTER.md",
+      "bytes": 45424,
+      "sha256": "97c4c05cdb00c5ea4082714e09fdef8f0557c6c76023e4aba1213488edfac844"
+    },
+    {
+      "path": "topic001/phase-a/v1.1/DISCLOSURE_AND_INDEPENDENCE.md",
+      "bytes": 3392,
+      "sha256": "39484052fb36f51c64d5e97fca1b150243eb3ee511bcc048e728bcd069ab767e"
+    },
+    {
+      "path": "topic001/phase-a/v1.1/PHASE_A_PROTOCOL_v1.1.md",
+      "bytes": 116494,
+      "sha256": "60f867158d4ba858854ac379bd545b509806411254bcc3ac4217715a29d9b4f6"
+    },
+    {
+      "path": "topic001/phase-a/v1.1/START_HERE.md",
+      "bytes": 2583,
+      "sha256": "58f949311483760283e9dd84014ef61b7ed1e5b44381ebc4f9f205ec55ab9856"
+    },
+    {
+      "path": "topic001/phase-a/v1.1/UPDATE_AND_CORRECTION_POLICY.md",
+      "bytes": 9626,
+      "sha256": "ef4fd192b8a051c5c3c1192870d72466af87b20567230f30635b042d4306c070"
+    },
+    {
+      "path": "topic001/phase-a/v1.1/WHO_DOCUMENT_PROVENANCE.md",
+      "bytes": 11930,
+      "sha256": "412fb56cc16651a371879bbe25634f8e24d788d879ed4cfec596163d6d6d5cb6"
+    }
+  ]
+}

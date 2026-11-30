@@ -1,0 +1,3 @@
+# License and scope
+
+Original research documentation in this release is offered by Mark Solinski under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Credit Mark Solinski, identify the version, link the version-specific DOI when available and indicate changes. Third-party materials, tool names and trademarks, externally sourced wording where rights subsist, and platform boilerplate are outside this grant. Publisher citations and factual identifiers are included for reference. Obtain the official appraisal materials from their publishers and follow their applicable terms.
